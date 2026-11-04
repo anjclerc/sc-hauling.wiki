@@ -1,0 +1,1 @@
+D'une idée de / An idea by **Akumetsu86** · fait par / made by **Claude** · prix / prices © [UEX](https://uexcorp.space) · minage / mining © [scmdb.net](https://scmdb.net) · [🐞 Bug](https://github.com/anjclerc/sc-hauling/issues/new?template=bug.yml) · [💡 Suggestion](https://github.com/anjclerc/sc-hauling/issues/new?template=suggestion.yml)
