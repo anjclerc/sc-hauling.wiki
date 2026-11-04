@@ -1,0 +1,37 @@
+# Missions
+
+## 🇫🇷 Français
+
+L'onglet **🎯 Missions** répond à la question : *« avec ma réputation actuelle, quelles missions puis-je faire, et que faut-il pour débloquer les suivantes ? »*
+
+### Utilisation
+1. Choisissez une **faction** (ex. Headhunters) et indiquez **votre rang actuel** (ex. Jr. Contractor). L'appli s'en souvient. Certaines factions ont plusieurs échelles (Standing, Hauling, Bounty Hunting…) : un rang par échelle.
+2. La page affiche :
+   - **✅ Disponibles maintenant** : les missions que vous pouvez accepter, groupées par type et triées par récompense ;
+   - **🔒 À débloquer** : les autres, avec ce qu'il manque : **rang requis** (et combien de réputation il reste) et/ou **missions à finir avant**, cliquables ;
+   - **Plus proposées à votre rang** : les missions que vous avez dépassées.
+3. Le bandeau **Prochain rang** indique combien de missions s'ouvrent au rang suivant.
+4. Ouvrez une mission pour voir ses systèmes, sa plage de rangs, ses prérequis, ce qu'elle **débloque**, les blocages de réputation et si elle peut donner un **blueprint**.
+5. Cochez **« J'ai fini cette mission »** : les missions qu'elle débloque passent dans les disponibles (si votre rang suffit).
+
+Les variantes d'une même mission (système, difficulté) sont regroupées. Les rangs et les missions finies sont inclus dans la sauvegarde JSON.
+
+> Données : [scmdb.net](https://scmdb.net) (via leur miroir GitHub, avec leur accord), mises à jour automatiquement chaque jour.
+
+## 🇬🇧 English
+
+The **🎯 Missions** tab answers: *"with my current reputation, which missions can I do, and what do I need to unlock the next ones?"*
+
+### How to use it
+1. Pick a **faction** (e.g. Headhunters) and set **your current rank** (e.g. Jr. Contractor). The app remembers it. Some factions use several ladders (Standing, Hauling, Bounty Hunting…): one rank per ladder.
+2. The page shows:
+   - **✅ Available now**: missions you can accept, grouped by type and sorted by reward;
+   - **🔒 To unlock**: the others, with what is missing: **required rank** (and how much reputation is left) and/or **missions to finish first**, clickable;
+   - **No longer offered at your rank**: missions you have outgrown.
+3. The **Next rank** badge shows how many missions open at the next rank.
+4. Open a mission to see its systems, rank range, prerequisites, what it **unlocks**, reputation lockouts and whether it can give a **blueprint**.
+5. Tick **"I finished this mission"**: the missions it unlocks move to available (if your rank is high enough).
+
+Variants of the same mission (system, difficulty) are grouped. Ranks and finished missions are included in the JSON backup.
+
+> Data: [scmdb.net](https://scmdb.net) (through their GitHub mirror, with their permission), updated automatically every day.
