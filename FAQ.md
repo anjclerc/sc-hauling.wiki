@@ -15,7 +15,7 @@ Les stocks changent très vite en jeu. Le calcul suppose un vaisseau plein : seu
 Ce sont des estimations : arrêts (station, ville, avant-poste), saut quantique, chargement, traversée d'un trou de ver. Ajustez ces valeurs à votre vaisseau dans **Réglages › Estimation du temps de trajet**.
 
 **Où sont mes données ? Puis-je les retrouver sur un autre appareil ?**
-Elles sont stockées dans votre navigateur, sur cet appareil uniquement. Pour transférer vos contrôles : **Réglages › Exporter** puis **Importer** sur l'autre appareil. Vider les données du site les efface.
+Elles sont stockées dans votre navigateur, sur cet appareil uniquement. Pour tout transférer (contrôles, contrats, lieux ajoutés, épingles, réglages) : **Réglages › Exporter mes données**, puis **Importer…** sur l'autre appareil ou navigateur, par exemple du fichier local vers le site en ligne. L'import ajoute ce qui manque sans rien effacer ; votre token n'est jamais exporté. Vider les données du site les efface.
 
 **Le token UEX est-il obligatoire ? Est-il en sécurité ?**
 Non, il est facultatif. Il reste dans votre navigateur et n'est envoyé qu'à UEX. Ne le partagez pas.
@@ -41,7 +41,7 @@ Stocks change very quickly in game. The calculation assumes a full ship: only yo
 They are estimates: stops (station, city, outpost), quantum jump, loading, wormhole crossing. Adjust these values to your ship in **Settings › Trip time estimate**.
 
 **Where is my data? Can I get it on another device?**
-It is stored in your browser, on this device only. To move your checks: **Settings › Export**, then **Import** on the other device. Clearing the site data erases it.
+It is stored in your browser, on this device only. To move everything (checks, contracts, added locations, pins, settings): **Settings › Export my data**, then **Import…** on the other device or browser, for example from the local file to the online site. Importing adds what is missing without deleting anything; your token is never exported. Clearing the site data erases it.
 
 **Is the UEX token required? Is it safe?**
 No, it is optional. It stays in your browser and is only sent to UEX. Do not share it.
