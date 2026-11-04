@@ -16,6 +16,15 @@ L'onglet **🎯 Missions** répond à la question : *« avec ma réputation actu
 
 Les variantes d'une même mission (système, difficulté) sont regroupées. Les rangs et les missions finies sont inclus dans la sauvegarde JSON.
 
+### Coût d'entrée
+Certaines missions se paient à l'acceptation (ex. *Goods for the Getting* de Bit Zeros : 33 000 aUEC). Le coût s'affiche en orange sur la mission.
+
+### 🛠 Blueprints
+Le bouton **🛠 Blueprints**, en haut de l'onglet, cherche un objet **ou un ingrédient** :
+- **Comment obtenir le blueprint** : connu par défaut, ou la liste des missions qui peuvent le donner, avec votre statut pour chacune (✅ disponible, 🔒 à débloquer, ⏹ plus proposée), selon les rangs choisis dans la vue Missions. Filtre **« Via une mission disponible pour moi »**.
+- **Ingrédients** : quantité, qualité minimale et **où les trouver** : 📡 **Signatures** (où les miner, avec les %) et 💰 **prix d'achat UEX** le plus bas (la qualité n'est pas garantie).
+- Dans une mission, la ligne **« Blueprints possibles »** renvoie vers chaque blueprint.
+
 > Données : [scmdb.net](https://scmdb.net) (via leur miroir GitHub, avec leur accord), mises à jour automatiquement chaque jour.
 
 ## 🇬🇧 English
@@ -33,5 +42,14 @@ The **🎯 Missions** tab answers: *"with my current reputation, which missions 
 5. Tick **"I finished this mission"**: the missions it unlocks move to available (if your rank is high enough).
 
 Variants of the same mission (system, difficulty) are grouped. Ranks and finished missions are included in the JSON backup.
+
+### Buy-in
+Some missions cost money to accept (e.g. Bit Zeros' *Goods for the Getting*: 33,000 aUEC). The cost is shown in orange on the mission.
+
+### 🛠 Blueprints
+The **🛠 Blueprints** button, at the top of the tab, searches an item **or an ingredient**:
+- **How to get the blueprint**: known by default, or the list of missions that can give it, with your status for each (✅ available, 🔒 to unlock, ⏹ no longer offered), based on the ranks chosen in the Missions view. Filter **"Through a mission available to me"**.
+- **Ingredients**: quantity, minimum quality and **where to find them**: 📡 **Signatures** (where to mine them, with %) and the lowest 💰 **UEX buy price** (quality not guaranteed).
+- In a mission, the **"Possible blueprints"** line links to each blueprint.
 
 > Data: [scmdb.net](https://scmdb.net) (through their GitHub mirror, with their permission), updated automatically every day.
