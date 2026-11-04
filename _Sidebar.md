@@ -6,6 +6,7 @@
 - [Contrats / Contracts](Contracts)
 - [Signatures](Signatures)
 - [📍 Lieu / Location](Location)
+- [🎯 Missions](Missions)
 - [Contrôles / Checks](Checks)
 - [FAQ](FAQ)
 - [🐞 Bugs & 💡 suggestions](Bugs-and-suggestions)
