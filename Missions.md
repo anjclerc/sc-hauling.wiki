@@ -25,6 +25,11 @@ Le bouton **🛠 Blueprints**, en haut de l'onglet, cherche un objet **ou un ing
 - **Ingrédients** : quantité, qualité minimale et **où les trouver** : 📡 **Signatures** (où les miner, avec les %) et 💰 **prix d'achat UEX** le plus bas (la qualité n'est pas garantie).
 - Dans une mission, la ligne **« Blueprints possibles »** renvoie vers chaque blueprint.
 
+### Lieux, suivi et qualité
+- **📍 Où accepter la mission** : certaines missions ne s'acceptent qu'à un endroit précis (ex. *Little Heavy Lifting* à Fallow Field). La pastille 📍 l'indique, et la mission dépliée liste aussi les **lieux où elle se déroule**. La recherche fonctionne aussi par lieu (ex. « Fallow Field »).
+- **⭐ Suivre** une mission ou un blueprint : l'étoile la place dans la section **Suivies / Suivis**, en haut, quelle que soit la faction ou la recherche.
+- **Qualité des ingrédients** : quand un blueprint demande une qualité minimale (ex. Titanium ≥ 900), la fiche estime la part des roches qui l'atteignent selon le système et le meilleur lieu (d'après les distributions de qualité de scmdb).
+
 > Données : [scmdb.net](https://scmdb.net) (via leur miroir GitHub, avec leur accord), mises à jour automatiquement chaque jour.
 
 ## 🇬🇧 English
@@ -51,5 +56,10 @@ The **🛠 Blueprints** button, at the top of the tab, searches an item **or an 
 - **How to get the blueprint**: known by default, or the list of missions that can give it, with your status for each (✅ available, 🔒 to unlock, ⏹ no longer offered), based on the ranks chosen in the Missions view. Filter **"Through a mission available to me"**.
 - **Ingredients**: quantity, minimum quality and **where to find them**: 📡 **Signatures** (where to mine them, with %) and the lowest 💰 **UEX buy price** (quality not guaranteed).
 - In a mission, the **"Possible blueprints"** line links to each blueprint.
+
+### Locations, following and quality
+- **📍 Where to accept the mission**: some missions can only be accepted at one place (e.g. *Little Heavy Lifting* at Fallow Field). The 📍 badge shows it, and the expanded mission also lists **where it takes place**. Search also works by location (e.g. "Fallow Field").
+- **⭐ Follow** a mission or blueprint: the star puts it in the **Followed** section at the top, whatever the faction or search.
+- **Ingredient quality**: when a blueprint requires a minimum quality (e.g. Titanium ≥ 900), the sheet estimates the share of rocks reaching it per system and best location (from scmdb quality distributions).
 
 > Data: [scmdb.net](https://scmdb.net) (through their GitHub mirror, with their permission), updated automatically every day.
