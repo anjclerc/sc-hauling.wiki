@@ -22,8 +22,8 @@
 
 ## Crédits / Credits
 
-🇫🇷 D'une idée de **Akumetsu86**, fait par **Claude** (IA d'Anthropic). Un grand merci à **[UEX](https://uexcorp.space)** et à sa communauté, qui relèvent les prix en jeu et les partagent gratuitement, ainsi qu'à **[scmdb.net](https://scmdb.net)** pour les données de minage.
+🇫🇷 D'une idée de **Akumetsu86**, fait par **Claude** (IA d'Anthropic). Un grand merci à **[UEX](https://uexcorp.space)** et à sa communauté, qui relèvent les prix en jeu et les partagent gratuitement, à **[scmdb.net](https://scmdb.net)** pour les données de minage, et à **[SC Trade Tools](https://sc-trade.tools)** et sa communauté pour leurs relevés de prix.
 
-🇬🇧 An idea by **Akumetsu86**, made by **Claude** (Anthropic's AI). Many thanks to **[UEX](https://uexcorp.space)** and its community, who record in-game prices and share them for free, and to **[scmdb.net](https://scmdb.net)** for the mining data.
+🇬🇧 An idea by **Akumetsu86**, made by **Claude** (Anthropic's AI). Many thanks to **[UEX](https://uexcorp.space)** and its community, who record in-game prices and share them for free, to **[scmdb.net](https://scmdb.net)** for the mining data, and to **[SC Trade Tools](https://sc-trade.tools)** and its community for their price reports.
 
 *Projet de fan non officiel / Unofficial fan project. Star Citizen® is a trademark of Cloud Imperium Rights LLC.*
