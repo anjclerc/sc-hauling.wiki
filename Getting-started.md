@@ -28,6 +28,10 @@ L'application s'affiche en **français** si votre navigateur est en français, e
 ### 5. Où sont mes données ?
 Réglages, token, contrats, contrôles et épingles sont enregistrés **dans votre navigateur**, sur cet appareil uniquement. Rien n'est envoyé ailleurs. Aucun cookie, aucun pistage.
 
+### 6. Installer l'appli et passer du PC au téléphone
+- **Installer** : sur iPhone, bouton *Partager* de Safari › *Sur l'écran d'accueil* ; sur Android, menu ⋮ de Chrome › *Installer l'application* ; sur ordinateur, bouton **📲 Installer SC Hauling** dans Réglages. L'appli s'ouvre en plein écran et garde les dernières données hors ligne.
+- **Transférer vos données** : **Réglages › 📱 Transférer vers un autre appareil › Générer le QR code**, puis scannez-le avec l'appareil photo du téléphone (ou envoyez-vous le lien). Les données voyagent dans le lien, sans serveur, jamais avec votre token ni votre secret key, et s'ajoutent à celles déjà présentes.
+
 ## 🇬🇧 English
 
 ### 1. Open the app
@@ -55,3 +59,7 @@ The app shows in **French** if your browser is in French, in **English** otherwi
 
 ### 5. Where is my data?
 Settings, token, contracts, checks and pins are stored **in your browser**, on this device only. Nothing is sent anywhere else. No cookies, no tracking.
+
+### 6. Install the app and move from PC to phone
+- **Install**: on iPhone, Safari's *Share* button › *Add to Home Screen*; on Android, Chrome's ⋮ menu › *Install app*; on a computer, the **📲 Install SC Hauling** button in Settings. The app opens full screen and keeps the latest data offline.
+- **Transfer your data**: **Settings › 📱 Transfer to another device › Generate the QR code**, then scan it with the phone's camera (or send yourself the link). The data travels inside the link, through no server, never with your token or secret key, and is added to what is already there.
