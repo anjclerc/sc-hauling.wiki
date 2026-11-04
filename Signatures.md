@@ -15,7 +15,7 @@ Cliquez sur une ressource pour voir **tous les lieux** où on la trouve, avec la
 
 Cliquez sur un **nom de lieu** pour ouvrir sa page [Lieu](Location), avec tous ses minerais. Le bouton **💰** ouvre la ressource dans [Ressources](Resources), avec son prix de vente.
 
-> Les données de minage viennent de [scmdb.net](https://scmdb.net) et correspondent à une version précise du jeu.
+> Les données de minage viennent de [scmdb.net](https://scmdb.net) et sont mises à jour automatiquement chaque jour (la version du jeu est indiquée sous la liste).
 
 ## 🇬🇧 English
 
@@ -32,4 +32,4 @@ Click a resource to see **every location** where it can be found, with the **max
 
 Click a **location name** to open its [Location](Location) page with all its ores. The **💰** button opens the resource in [Resources](Resources) with its sell price.
 
-> Mining data comes from [scmdb.net](https://scmdb.net) and matches a specific game version.
+> Mining data comes from [scmdb.net](https://scmdb.net) and is updated automatically every day (the game version is shown below the list).
