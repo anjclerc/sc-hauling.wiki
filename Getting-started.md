@@ -23,7 +23,7 @@ Dans l'onglet **Ressources** :
 - **Point de départ (où je suis)** ajoute le trajet jusqu'au premier terminal dans les temps estimés.
 
 ### 4. La langue
-L'application s'affiche en **français** si votre navigateur est en français, en **anglais** sinon. Pour la forcer : **Réglages › Langue / Language**.
+L'application s'affiche en **français** ou en **allemand** selon la langue de votre navigateur, en **anglais** sinon. Pour la forcer : **Réglages › Langue / Language** (Français, English, Deutsch).
 
 ### 5. Où sont mes données ?
 Réglages, token, contrats, contrôles et épingles sont enregistrés **dans votre navigateur**, sur cet appareil uniquement. Rien n'est envoyé ailleurs. Aucun cookie, aucun pistage.
@@ -55,7 +55,7 @@ In the **Resources** tab:
 - **Starting point (where I am)** adds the flight to the first terminal to the estimated times.
 
 ### 4. Language
-The app shows in **French** if your browser is in French, in **English** otherwise. To force it: **Settings › Language**.
+The app shows in **French** or **German** depending on your browser language, in **English** otherwise. To force it: **Settings › Language** (Français, English, Deutsch).
 
 ### 5. Where is my data?
 Settings, token, contracts, checks and pins are stored **in your browser**, on this device only. Nothing is sent anywhere else. No cookies, no tracking.
