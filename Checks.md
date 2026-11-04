@@ -15,7 +15,7 @@ L'application calcule le **bénéfice réel** (par SCU et par voyage), l'écart 
 ### L'historique
 Chaque route suivie garde tous ses contrôles. Une route validée passe **« 🔁 à recontrôler »** après 14 jours (réglable). **Nouveau contrôle** pré-remplit la fiche avec les prix UEX du jour et vos derniers frais. Le bandeau **« Prix UEX du jour »** indique si la route est toujours intéressante.
 
-Les seuils (bénéfice minimum, écart toléré, délai de recontrôle) se règlent dans **Réglages**. Vos contrôles s'exportent et s'importent en JSON.
+Les seuils (bénéfice minimum, écart toléré, délai de recontrôle) se règlent dans **Réglages**. Vos contrôles, avec toutes vos autres données, s'exportent et s'importent dans **Réglages › Exporter mes données / Importer…**.
 
 ## 🇬🇧 English
 
@@ -32,4 +32,4 @@ The app calculates the **real profit** (per SCU and per trip), the difference wi
 ### History
 Each tracked route keeps all its checks. A validated route becomes **"🔁 to recheck"** after 14 days (adjustable). **New check** pre-fills the sheet with today's UEX prices and your last costs. The **"Today's UEX prices"** banner tells you whether the route is still worth it.
 
-Thresholds (minimum profit, tolerated difference, recheck delay) are set in **Settings**. Checks can be exported and imported as JSON.
+Thresholds (minimum profit, tolerated difference, recheck delay) are set in **Settings**. Your checks, along with all your other data, can be exported and imported in **Settings › Export my data / Import…**.
