@@ -8,7 +8,7 @@ Toute l'application tient dans **`index.html`** : HTML, CSS et JavaScript, sans 
 ### Sources de données
 - **API UEX 2.0** (`https://api.uexcorp.uk/2.0/`), lue directement depuis le navigateur. Les appels utilisés (`commodities_prices_all`, `terminals?type=commodity`, `commodities`, `vehicles`, `terminals_distances`) sont publics. Le token, facultatif, est envoyé dans l'en-tête `Authorization: Bearer …`. Les réponses sont mises en cache dans le navigateur (prix : 30 min).
 - **Données de minage** : [scmdb.net](https://scmdb.net), via leur miroir GitHub [KrovaxCode/SCMDB_DATA](https://github.com/KrovaxCode/SCMDB_DATA) (scmdb.net en secours). Une copie est intégrée au fichier (constante `MINING`) ; au démarrage, la page charge `data/mining.json` et la remplace si elle est valide.
-- **Envoi de relevés à UEX** : `POST data_submit` avec `Authorization: Bearer <token>` et la secret key dans l'en-tête **`secret_key`** (l'en-tête `secret-key` de la documentation est bloqué par le navigateur, CORS). Page de diagnostic : `tools/uex-envoi-test.html` (mode test).
+- **Envoi de relevés à UEX** : `POST data_submit` avec `Authorization: Bearer <token>` et la secret key dans l'en-tête **`secret_key`** (l'en-tête `secret-key` de la documentation est bloqué par le navigateur, CORS).
 
 ### Mise à jour automatique des données
 Le workflow **« Mise à jour des données »** (`.github/workflows/update-data.yml`) lance chaque jour `node scripts/update-data.mjs`, et à la demande via **Actions › Run workflow**. Il écrit dans `data/` :
@@ -40,7 +40,7 @@ The whole app lives in **`index.html`**: HTML, CSS and JavaScript, with no depen
 ### Data sources
 - **UEX API 2.0** (`https://api.uexcorp.uk/2.0/`), read directly from the browser. The calls used (`commodities_prices_all`, `terminals?type=commodity`, `commodities`, `vehicles`, `terminals_distances`) are public. The optional token is sent in the `Authorization: Bearer …` header. Responses are cached in the browser (prices: 30 min).
 - **Mining data**: [scmdb.net](https://scmdb.net), through their GitHub mirror [KrovaxCode/SCMDB_DATA](https://github.com/KrovaxCode/SCMDB_DATA) (scmdb.net as a fallback). A copy is embedded in the file (`MINING` constant); at startup, the page loads `data/mining.json` and replaces it if valid.
-- **Submitting reports to UEX**: `POST data_submit` with `Authorization: Bearer <token>` and the secret key in the **`secret_key`** header (the documented `secret-key` header is blocked by browsers, CORS). Diagnostic page: `tools/uex-envoi-test.html` (test mode).
+- **Submitting reports to UEX**: `POST data_submit` with `Authorization: Bearer <token>` and the secret key in the **`secret_key`** header (the documented `secret-key` header is blocked by browsers, CORS).
 
 ### Automatic data updates
 The **"Mise à jour des données"** workflow (`.github/workflows/update-data.yml`) runs `node scripts/update-data.mjs` every day, and on demand via **Actions › Run workflow**. It writes to `data/`:
